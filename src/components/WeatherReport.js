@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import axios from "axios";
 
 const WEATHER_API_BASE_URL = "https://api.openweathermap.org/data/2.5/weather";
-const WEATHER_ICON_BASE_URL = "https://openweathermap.org/img/wn";
 const API_KEY = process.env.REACT_APP_WEATHER_API_KEY;
 
 // Helper function to map Axios errors to clear user-facing messages
